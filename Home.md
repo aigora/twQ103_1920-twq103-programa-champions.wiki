@@ -5,22 +5,21 @@ Primero de todo mostramos el logo relacionado con el programa, que como se puede
 
 ![](https://github.com/aigora/twQ103_1920-twq103-programa-champions/blob/master/logo.png)
 
-Con el diagrama de flujo que te mostramos a continuación tendrás más facilidad para entender el trabajo.
 
-
-FUNCIONAMIENTO DEL TRABAJO
+FUNCIONAMIENTO DEL PROGRAMA
 
 Cuando ejecutas el archivo por primera vez en el compilador, aparece un menú que te pide seleccionar una de las 4 opciones para avanzar con el programa. En caso de no elegir una opción correcta se volverá a pedir reiteradamente.
 ![](https://github.com/aigora/twQ103_1920-twq103-programa-champions/blob/master/Menu%20inicial.PNG)
 
 
 OPCIÓN NUMERO 1
-La opción numero 1 te permite hacer tu propia selección de la competición, es decir, tu eliges los enfrentamientos de octavos de final, cuartos de final, semifinales y final incluyendo al ganador de cada enfrentamiento.
-El programa te mostrará los 16 equipos elegidos para esto y te pedirá que vayas eligiendo los enfrentamientos de cada eliminatoria. Tu deberás ir escribiendo el nombre que tu quieras e irás avanzando.
+
+La opción numero 1 te permite hacer tu propia selección de la competición, es decir, tienes que elegir los enfrentamientos de octavos de final, cuartos de final, semifinales y final incluyendo al ganador de cada enfrentamiento.
+El programa te mostrará los 16 equipos elegidos para esto y te pedirá que vayas eligiendo los enfrentamientos de cada eliminatoria. Deberás ir escribiendo el nombre que quieras y el programa irá avanzando.
 Aquí te mostramos una imagen de cómo se mostraría en el programa la opción numero 1.
 ![](https://github.com/aigora/twQ103_1920-twq103-programa-champions/blob/master/Opcion%201-1.PNG)
 
-Una vez has seleccionado todos los enfrentamientos y sus correspondientes ganadores, te pedirá que decidas el ganador de la Champions y lo imprimirá por pantalla. Aquí te mostramos un ejemplo de como se mostrará toda la ejecución.
+Una vez has seleccionado todos los enfrentamientos y sus correspondientes ganadores, te pedirá que decidas el ganador de la Champions y lo imprimirá por pantalla. Aquí te mostramos un ejemplo de como se mostraría toda la ejecución.
 
 ![](https://github.com/aigora/twQ103_1920-twq103-programa-champions/blob/master/Opcion%201-2.PNG)
 
@@ -30,8 +29,9 @@ Como puedes observar, una vez acabes, tus datos se guardarán en el fichero 'Eli
 
 
 OPCIÓN NUMERO 2
+
 Esta opción te permite elegir un jugador de entre los 32 equipos que componen la Champions para poder ver sus estadísticas.
-Primero te pide que elijas un grupo entre la A-H. Aqui te mostramos cómo sería.
+Primero te pide que elijas un grupo entre la A-H. Aquí te mostramos cómo sería.
 
 ![](https://github.com/aigora/twQ103_1920-twq103-programa-champions/blob/master/Opcion%202-1.PNG)
 
@@ -39,7 +39,7 @@ Una vez elegido el grupo correctamente, el programa mostrará los 4 equipos que 
 
 ![](https://github.com/aigora/twQ103_1920-twq103-programa-champions/blob/master/Opcion%202-2.PNG)
 
-Una vez elegido el equipo, se mostrarán los 11 jugadores que lo componen y deberás seleccionar a uno de ellos para vez sus estadísticas. Te vamos a mostrar un ejemplo eligiendo el Paris Saint-Germain, y como jugador elegido Neymar.
+Una vez elegido el equipo, se mostrarán los 11 jugadores que lo componen y deberás seleccionar a uno de ellos para ver sus estadísticas. Te vamos a mostrar un ejemplo eligiendo el Paris Saint-Germain como equipo, y como jugador a Neymar.
 
 ![](https://github.com/aigora/twQ103_1920-twq103-programa-champions/blob/master/Opcion%202-3.PNG)
 ![](https://github.com/aigora/twQ103_1920-twq103-programa-champions/blob/master/Opcion%202-4.PNG)
@@ -51,7 +51,7 @@ Con esta opción podrás hacer el mejor 11 de la Champions según tu gusto. En p
 
 ![](https://github.com/aigora/twQ103_1920-twq103-programa-champions/blob/master/Opcion%203-1.PNG)
 
-Una vez has visto los 8 mejores equipos, deberás presionar una tecla para continuar y se te mostrarán los 8 porteros correspondientes a los 8 mejores equipos y se te preguntará que elijas a uno de ellos.
+Una vez has visto los 8 mejores equipos, deberás presionar una tecla para continuar y se te mostrarán los 8 porteros correspondientes a los 8 mejores equipos y se te preguntará que elijas a uno de ellos. Si tu elección no es válida, el programa la pedirá de nuevo.
 
 ![](https://github.com/aigora/twQ103_1920-twq103-programa-champions/blob/master/Opcion%203-2.PNG)
 
@@ -77,5 +77,8 @@ OPCIÓN NÚMERO 4
 Esta es la última opción que da el programa y tendrá una función muy sencilla, que será la de salir y terminar el programa.
 
 ![](https://github.com/aigora/twQ103_1920-twq103-programa-champions/blob/master/Opcion%204-1.PNG)
+
+
+Una vez se ha terminado la explicación del programa, aquí dejamos el diagrama de flujo a modo de resumen con todas las variantes del programa.
 
 
