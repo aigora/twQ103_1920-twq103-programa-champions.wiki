@@ -70,5 +70,12 @@ Por último, se mostrarán los 24 mejores delanteros y tendrás que elegir a los
 Una vez terminada la elección de tu mejor 11, el programa preguntará si deseas ver tu selección. En caso afirmativo te pedirá que vayas a la carpeta del programa y selecciones un fichero que se llama 'mejor11.txt', que se ha creado automáticamente con tu mejor 11. 
 En caso negativo, el programa terminará pero también incluirá un mensaje de donde se ha guardado tu elección por si quisieses verla en otro momento.
 
+![](https://github.com/aigora/twQ103_1920-twq103-programa-champions/blob/master/Opcion%203-6.PNG)
+
+OPCIÓN NÚMERO 4
+
+Esta es la última opción que da el programa y tendrá una función muy sencilla, que será la de salir y terminar el programa.
+
+![](https://github.com/aigora/twQ103_1920-twq103-programa-champions/blob/master/Opcion%204-1.PNG)
 
 
