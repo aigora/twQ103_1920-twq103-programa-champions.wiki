@@ -45,6 +45,30 @@ Una vez elegido el equipo, se mostrarán los 11 jugadores que lo componen y debe
 ![](https://github.com/aigora/twQ103_1920-twq103-programa-champions/blob/master/Opcion%202-4.PNG)
 
 
+OPCIÓN NÚMERO 3
+
+Con esta opción podrás hacer el mejor 11 de la Champions según tu gusto. En primer lugar se te mostrarán los 8 mejores equipos de los que tendrás que elegir a dichos jugadores. Esto se puede apreciar en la siguiente imagen:
+
+![](https://github.com/aigora/twQ103_1920-twq103-programa-champions/blob/master/Opcion%203-1.PNG)
+
+Una vez has visto los 8 mejores equipos, deberás presionar una tecla para continuar y se te mostrarán los 8 porteros correspondientes a los 8 mejores equipos y se te preguntará que elijas a uno de ellos.
+
+![](https://github.com/aigora/twQ103_1920-twq103-programa-champions/blob/master/Opcion%203-2.PNG)
+
+Cuando hayas terminado la elección del portero, el programa continuará y te enseñará los 32 mejores defensas (4 por equipo, 8 equipos), y tendrás que elegir a cuatro de ellos. En caso de que elijas un número erróneo el programa te los pedirá de nuevo.
+
+![](https://github.com/aigora/twQ103_1920-twq103-programa-champions/blob/master/Opcion%203-3.PNG)
+
+Una vez has elegido los 4 defensas para tu mejor 11, el programa mostrará los 24 mejores centrocampistas (3 por equipo, 8 equipos), y tendrás que elegir a tres de ellos. Nuevamente en caso de elección no válida, se te pedirán otra vez.
+
+![](https://github.com/aigora/twQ103_1920-twq103-programa-champions/blob/master/Opcion%203-4.PNG)
+
+Por último, se mostrarán los 24 mejores delanteros y tendrás que elegir a los tres mejores con las mismas reglas que anteriormente.
+
+![](https://github.com/aigora/twQ103_1920-twq103-programa-champions/blob/master/Opcion%203-5.PNG)
+
+Una vez terminada la elección de tu mejor 11, el programa preguntará si deseas ver tu selección. En caso afirmativo te pedirá que vayas a la carpeta del programa y selecciones un fichero que se llama 'mejor11.txt', que se ha creado automáticamente con tu mejor 11. 
+En caso negativo, el programa terminará pero también incluirá un mensaje de donde se ha guardado tu elección por si quisieses verla en otro momento.
 
 
 
