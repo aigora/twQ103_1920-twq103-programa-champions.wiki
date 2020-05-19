@@ -1,4 +1,4 @@
-Welcome to the twQ103_1920-twq103-programa-champions wiki!
+Bienvenido a la Wiki de nuestro programa de la Champions!!
 
 A través de esta Wiki te vamos a enseñar a usar nuestro programa para que no tengas ningún problema con él.
 Primero de todo mostramos el logo relacionado con el programa, que como se puede apreciar está relacionado con la Champions League.
