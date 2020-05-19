@@ -9,6 +9,7 @@ Primero de todo mostramos el logo relacionado con el programa, que como se puede
 FUNCIONAMIENTO DEL PROGRAMA
 
 Cuando ejecutas el archivo por primera vez en el compilador, aparece un menú que te pide seleccionar una de las 4 opciones para avanzar con el programa. En caso de no elegir una opción correcta se volverá a pedir reiteradamente.
+
 ![](https://github.com/aigora/twQ103_1920-twq103-programa-champions/blob/master/Menu%20inicial.PNG)
 
 
@@ -17,6 +18,7 @@ OPCIÓN NUMERO 1
 La opción numero 1 te permite hacer tu propia selección de la competición, es decir, tienes que elegir los enfrentamientos de octavos de final, cuartos de final, semifinales y final incluyendo al ganador de cada enfrentamiento.
 El programa te mostrará los 16 equipos elegidos para esto y te pedirá que vayas eligiendo los enfrentamientos de cada eliminatoria. Deberás ir escribiendo el nombre que quieras y el programa irá avanzando.
 Aquí te mostramos una imagen de cómo se mostraría en el programa la opción numero 1.
+
 ![](https://github.com/aigora/twQ103_1920-twq103-programa-champions/blob/master/Opcion%201-1.PNG)
 
 Una vez has seleccionado todos los enfrentamientos y sus correspondientes ganadores, te pedirá que decidas el ganador de la Champions y lo imprimirá por pantalla. Aquí te mostramos un ejemplo de como se mostraría toda la ejecución.
