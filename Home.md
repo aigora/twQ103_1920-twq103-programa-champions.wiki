@@ -6,8 +6,7 @@ Primero de todo mostramos el logo relacionado con el programa, que como se puede
 ![](https://github.com/aigora/twQ103_1920-twq103-programa-champions/blob/master/logo.png)
 
 
-
-                                       **FUNCIONAMIENTO DEL PROGRAMA**
+**FUNCIONAMIENTO DEL PROGRAMA**
 
 Cuando ejecutas el archivo por primera vez en el compilador, aparece un menú que te pide seleccionar una de las 4 opciones para avanzar con el programa. En caso de no elegir una opción correcta se volverá a pedir reiteradamente.
 
@@ -82,6 +81,6 @@ Esta es la última opción que da el programa y tendrá una función muy sencill
 ![](https://github.com/aigora/twQ103_1920-twq103-programa-champions/blob/master/Opcion%204-1.PNG)
 
 
-Una vez se ha terminado la explicación del programa, aquí dejamos el diagrama de flujo a modo de resumen con todas las variantes del programa.
+Una vez se ha terminado la explicación del programa, aquí dejamos el diagrama de flujo a modo de resumen de todo lo explicado.
 
 
