@@ -29,3 +29,22 @@ Una vez has seleccionado todos los enfrentamientos y sus correspondientes ganado
 Como puedes observar, una vez acabes, tus datos se guardarán en el fichero 'Eliminatorias.txt' de la carpeta del programa que podrás visitar cuando quieras.
 
 
+OPCIÓN NUMERO 2
+Esta opción te permite elegir un jugador de entre los 32 equipos que componen la Champions para poder ver sus estadísticas.
+Primero te pide que elijas un grupo entre la A-H. Aqui te mostramos cómo sería.
+
+![](https://github.com/aigora/twQ103_1920-twq103-programa-champions/blob/master/Opcion%202-1.PNG)
+
+Una vez elegido el grupo correctamente, el programa mostrará los 4 equipos que componen el grupo, y deberás elegir uno de ellos. Te vamos a mostrar un ejemplo con el grupo A:
+
+![](https://github.com/aigora/twQ103_1920-twq103-programa-champions/blob/master/Opcion%202-2.PNG)
+
+Una vez elegido el equipo, se mostrarán los 11 jugadores que lo componen y deberás seleccionar a uno de ellos para vez sus estadísticas. Te vamos a mostrar un ejemplo eligiendo el Paris Saint-Germain, y como jugador elegido Neymar.
+
+![](https://github.com/aigora/twQ103_1920-twq103-programa-champions/blob/master/Opcion%202-3.PNG)
+![](https://github.com/aigora/twQ103_1920-twq103-programa-champions/blob/master/Opcion%202-4.PNG)
+
+
+
+
+
