@@ -6,14 +6,15 @@ Primero de todo mostramos el logo relacionado con el programa, que como se puede
 ![](https://github.com/aigora/twQ103_1920-twq103-programa-champions/blob/master/logo.png)
 
 
-FUNCIONAMIENTO DEL PROGRAMA
+
+                                       **FUNCIONAMIENTO DEL PROGRAMA**
 
 Cuando ejecutas el archivo por primera vez en el compilador, aparece un menú que te pide seleccionar una de las 4 opciones para avanzar con el programa. En caso de no elegir una opción correcta se volverá a pedir reiteradamente.
 
 ![](https://github.com/aigora/twQ103_1920-twq103-programa-champions/blob/master/Menu%20inicial.PNG)
 
 
-OPCIÓN NUMERO 1
+* OPCIÓN NUMERO 1
 
 La opción numero 1 te permite hacer tu propia selección de la competición, es decir, tienes que elegir los enfrentamientos de octavos de final, cuartos de final, semifinales y final incluyendo al ganador de cada enfrentamiento.
 El programa te mostrará los 16 equipos elegidos para esto y te pedirá que vayas eligiendo los enfrentamientos de cada eliminatoria. Deberás ir escribiendo el nombre que quieras y el programa irá avanzando.
@@ -30,7 +31,7 @@ Una vez has seleccionado todos los enfrentamientos y sus correspondientes ganado
 Como puedes observar, una vez acabes, tus datos se guardarán en el fichero 'Eliminatorias.txt' de la carpeta del programa que podrás visitar cuando quieras.
 
 
-OPCIÓN NUMERO 2
+* OPCIÓN NUMERO 2
 
 Esta opción te permite elegir un jugador de entre los 32 equipos que componen la Champions para poder ver sus estadísticas.
 Primero te pide que elijas un grupo entre la A-H. Aquí te mostramos cómo sería.
@@ -47,7 +48,7 @@ Una vez elegido el equipo, se mostrarán los 11 jugadores que lo componen y debe
 ![](https://github.com/aigora/twQ103_1920-twq103-programa-champions/blob/master/Opcion%202-4.PNG)
 
 
-OPCIÓN NÚMERO 3
+* OPCIÓN NÚMERO 3
 
 Con esta opción podrás hacer el mejor 11 de la Champions según tu gusto. En primer lugar se te mostrarán los 8 mejores equipos de los que tendrás que elegir a dichos jugadores. Esto se puede apreciar en la siguiente imagen:
 
@@ -74,7 +75,7 @@ En caso negativo, el programa terminará pero también incluirá un mensaje de d
 
 ![](https://github.com/aigora/twQ103_1920-twq103-programa-champions/blob/master/Opcion%203-6.PNG)
 
-OPCIÓN NÚMERO 4
+* OPCIÓN NÚMERO 4
 
 Esta es la última opción que da el programa y tendrá una función muy sencilla, que será la de salir y terminar el programa.
 
